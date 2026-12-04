@@ -5,3 +5,4 @@ pydantic
 apscheduler
 psycopg2-binary
 firebase-admin
+psycopg[binary]
