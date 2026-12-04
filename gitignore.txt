@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Prepare backend for Neon and Render deployment"
+git branch -M main
+git remote add origin https://github.com/mohamedfathy-hue/med-tracker-backend.git
+git push -u origin main

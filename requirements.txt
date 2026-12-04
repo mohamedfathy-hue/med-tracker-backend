@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+apscheduler
+psycopg2-binary
+firebase-admin
